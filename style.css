@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 25%;
+    background-color: rgb(28, 74, 42);
+    padding: 10px;
+}
+
+.chat-area {
+    width: 75%;
+    background-color: rgb(150, 141, 141);
+    display: flex;
+    flex-direction: column;
+}
+
+.top {
+    background-color: rgb(1, 35, 1);
+    padding: 10px;
+}
+
+#messages {
+    flex: 1;
+    background-color: rgb(142, 142, 142);
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.bottom {
+    background-color: rgb(95, 95, 87);
+    padding: 10px;
+}
+.welcome {
+    height: 100vh;
+    background-color: rgb(144, 140, 103);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome input {
+    margin: 5px;
+    padding: 8px;
+}
+
+.welcome button {
+    margin: 5px;
+    padding: 8px 15px;
+}
